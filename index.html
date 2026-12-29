@@ -1,1 +1,86 @@
-index.html
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My Profile</h1>
+            <p>私のプロフィールへようこそ！</p>
+        </header>
+
+        <main>
+            <div class="profile-card">
+
+                <!-- 写真を表示する場所 -->
+                <div class="photo-area">
+                    <img
+                        id="profile-photo"
+                        alt="プロフィール写真"
+                        hidden
+                    >
+
+                    <div id="photo-placeholder">
+                        📷
+                        <p>PHOTO</p>
+                    </div>
+                </div>
+
+                <!-- 名前 -->
+                <h2 id="name"></h2>
+
+                <!-- プロフィール情報 -->
+                <div class="profile-info">
+
+                    <div class="info-item">
+                        <span class="label">大学名</span>
+                        <p id="university"></p>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="label">学部・学科</span>
+                        <p id="department"></p>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="label">学年</span>
+                        <p id="grade"></p>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="label">趣味</span>
+                        <p id="hobby"></p>
+                    </div>
+
+                </div>
+
+                <!-- ボタン -->
+                <button id="message-button" type="button">
+                    Click Me ♡
+                </button>
+
+                <p id="message"></p>
+
+            </div>
+        </main>
+
+        <footer>
+            <p>© My Profile</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
