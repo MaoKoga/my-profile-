@@ -1,0 +1,225 @@
+/* ページ全体 */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: "Meiryo", sans-serif;
+
+    background: #fff7fa;
+
+    color: #555;
+}
+
+/* 全体の配置 */
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* ヘッダー */
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #e78eae;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #888;
+    font-size: 15px;
+}
+
+/* プロフィールカード */
+
+.profile-card {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+/* 写真エリア */
+
+.photo-area {
+    width: 180px;
+    height: 180px;
+
+    margin: 0 auto 25px;
+
+    border-radius: 50%;
+
+    border: 4px solid #f5b7cc;
+
+    overflow: hidden;
+
+    background: #fff0f5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 写真 */
+
+#profile-photo {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+#profile-photo[hidden] {
+    display: none;
+}
+
+/* 写真がない場合 */
+
+#photo-placeholder {
+    font-size: 45px;
+    color: #e7a3bc;
+}
+
+#photo-placeholder p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* 名前 */
+
+.profile-card h2 {
+    color: #e78eae;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+/* プロフィール情報 */
+
+.profile-info {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.info-item {
+    background: #fff7fa;
+
+    border-radius: 15px;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+    text-align: left;
+}
+
+/* 項目名 */
+
+.label {
+    color: #e78eae;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+/* 内容 */
+
+.info-item p {
+    margin: 8px 0 0;
+
+    font-size: 16px;
+}
+
+/* ボタン */
+
+button {
+    margin-top: 25px;
+
+    padding: 12px 35px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #f3a6c1;
+
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e78eae;
+
+    transform: scale(1.05);
+}
+
+button:focus-visible {
+    outline: 3px solid #a74469;
+    outline-offset: 3px;
+}
+
+/* メッセージ */
+
+#message {
+    color: #e78eae;
+
+    margin-top: 20px;
+
+    font-size: 15px;
+}
+
+/* フッター */
+
+footer {
+    text-align: center;
+
+    margin-top: 40px;
+
+    color: #aaa;
+
+    font-size: 12px;
+}
+
+/* スマートフォン対応 */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    .profile-card {
+        padding: 30px 20px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .photo-area {
+        width: 150px;
+        height: 150px;
+    }
+
+}
